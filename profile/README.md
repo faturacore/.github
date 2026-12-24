@@ -70,4 +70,4 @@ Hepsi MIT lisansıyla yayımlanacak. İlk depo açıldığında haber almak içi
 
 **Faturacore modernises and simplifies e-invoicing integration in Türkiye.** Designed for developers, but open to everyone. Issue e-Fatura and e-Arşiv Fatura from your software, from the dashboard, or with your Agent.
 
-It has not launched yet; the full introduction and the e-invoicing guides are at [faturacore.com](https://faturacore.com). When it launches, you will sign up, get a test key and issue your first invoice in the test environment without talking to anyone. The Go SDK, the command line tool, the editor extensions, the Agent skills and the sample projects will be published here under the MIT licence.
+It has not launched yet; the full introduction and the e-invoicing guides are at [faturacore.com](https://faturacore.com/en). When it launches, you will sign up, get a test key and issue your first invoice in the test environment without talking to anyone. The Go SDK, the command line tool, the editor extensions, the Agent skills and the sample projects will be published here under the MIT licence.
